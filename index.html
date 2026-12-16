@@ -164,14 +164,16 @@
 
         <!-- Right CTA + Mobile Menu Button -->
         <div class="flex items-center gap-2.5">
-          <button
+          <a
             id="openResumeBtn"
-            type="button"
+            href="https://plusfolio.dpdns.org/r/?id=1ae50f79-485c-464c-92bb-36465625794e"
+            target="_blank"
+            rel="noopener noreferrer"
             class="hidden sm:inline-flex items-center gap-2 px-4 py-2.5 rounded-full bg-brand-red hover:bg-brand-redDark text-white text-xs sm:text-sm font-semibold shadow-redGlow transition-all"
           >
             <span>Full-Time CV</span>
-            <i data-lucide="file-text" class="w-4 h-4"></i>
-          </button>
+            <i data-lucide="external-link" class="w-4 h-4"></i>
+          </a>
           <button
             id="mobileMenuToggle"
             type="button"
@@ -219,13 +221,14 @@
           >Contact &amp; Inquiry</a
         >
         <div class="pt-2 flex gap-2">
-          <button
+          <a
             id="mobileResumeBtn"
-            type="button"
-            class="flex-1 py-2.5 px-4 rounded-full bg-brand-red text-white text-sm font-semibold"
+            href="https://plusfolio.dpdns.org/r/?id=1ae50f79-485c-464c-92bb-36465625794e"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="flex-1 py-2.5 px-4 rounded-full bg-brand-red text-white text-sm font-semibold text-center"
+            >Full-Time CV</a
           >
-            Full-Time CV
-          </button>
           <a
             id="mobileWaTopBtn"
             href="#contact"
@@ -743,14 +746,16 @@
                   <span>Let's Work Together</span>
                   <i data-lucide="arrow-right" class="w-4 h-4"></i>
                 </button>
-                <button
+                <a
                   id="aboutResumeBtn"
-                  type="button"
+                  href="https://plusfolio.dpdns.org/r/?id=1ae50f79-485c-464c-92bb-36465625794e"
+                  target="_blank"
+                  rel="noopener noreferrer"
                   class="inline-flex items-center gap-2 px-5 py-3 rounded-full border border-gray-300 hover:border-gray-900 text-gray-900 text-sm font-semibold transition-all"
                 >
-                  <i data-lucide="award" class="w-4 h-4 text-brand-red"></i>
-                  <span>Recruiter Summary</span>
-                </button>
+                  <i data-lucide="file-text" class="w-4 h-4 text-brand-red"></i>
+                  <span>View Full Resume</span>
+                </a>
               </div>
             </div>
           </div>
@@ -1473,13 +1478,22 @@
           </div>
 
           <div class="no-print flex flex-wrap items-center gap-3 pt-2">
+            <a
+              href="https://plusfolio.dpdns.org/r/?id=1ae50f79-485c-464c-92bb-36465625794e"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-brand-red hover:bg-brand-redDark text-white text-xs sm:text-sm font-semibold shadow-redGlow transition-all"
+            >
+              <i data-lucide="external-link" class="w-4 h-4"></i>
+              <span>Open Full Resume</span>
+            </a>
             <button
               id="resumeInterviewWaBtn"
               type="button"
-              class="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-brand-red hover:bg-brand-redDark text-white text-xs sm:text-sm font-semibold shadow-redGlow transition-all"
+              class="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-gray-950 hover:bg-gray-800 text-white text-xs sm:text-sm font-semibold transition-all"
             >
               <i data-lucide="calendar" class="w-4 h-4"></i>
-              <span>Schedule Interview on WhatsApp</span>
+              <span>Schedule Interview</span>
             </button>
             <button
               id="printResumeBtn"
@@ -1513,6 +1527,8 @@
         whatsappNumber: "916353325470",
         email: "bhudevkrish1@gmail.com",
         instagramHandle: "kx_cinematicss",
+        resumeUrl:
+          "https://plusfolio.dpdns.org/r/?id=1ae50f79-485c-464c-92bb-36465625794e",
         generalInquiryMsg:
           "Hi Krish! I just checked your portfolio website and would like to discuss a video editing / content project or opportunity with you.",
 
@@ -2174,19 +2190,12 @@
             copyToClipboard(PORTFOLIO_CONFIG.email, "Email"),
           );
 
-        // Resume Modal triggers
-        document
-          .getElementById("openResumeBtn")
-          .addEventListener("click", openResumeModal);
+        // Mobile Resume link closes mobile menu on tap
         document
           .getElementById("mobileResumeBtn")
           .addEventListener("click", () => {
             mobileMenu.classList.add("hidden");
-            openResumeModal();
           });
-        document
-          .getElementById("aboutResumeBtn")
-          .addEventListener("click", openResumeModal);
         document
           .getElementById("closeResumeModal")
           .addEventListener("click", closeResumeModal);
